@@ -16,6 +16,10 @@ I enjoy experimenting with new technologies, building side projects, and explori
 2. **[Minha Companhia](https://minhacompanhia.com.br/)**: A platform connecting families with professionals who accompany older adults to appointments and everyday activities.
 3. **[Sidemed](https://www.sidemed.com.br/app)**: A health app that organizes personal medical information and makes it easier to access care across borders.
 
+## Case study 📄
+
+**[Tom: from market research to the App Store](https://github.com/jeanmenezesmagalhaes/tom-case-study)**: How I found the problem, chose the channel and built an AI travel insurance app on my own, with the research, product decisions and AI guardrails behind it.
+
 ## Interests & Focus 🧠
 
 - Generative AI & LLMs
