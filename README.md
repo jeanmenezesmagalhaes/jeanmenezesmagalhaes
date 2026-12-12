@@ -13,7 +13,7 @@ I enjoy experimenting with new technologies, building side projects, and explori
 ## Products I've built
 
 1. **[Sidemed](https://www.sidemed.com.br/app)**: A health app that organizes personal medical information and makes it easier to access care across borders. Users in 17 countries, with no funding round.
-2. **[Tom](https://falacomotom.com.br/)**: An AI travel insurance app I built 0 to 1, end-to-end, from market research to the App Store, acting as PM, designer and developer.
+2. **[Tom](https://falacomotom.com.br/)**: An AI travel insurance app I built end-to-end, from market research to the App Store.
 
 ## Case study 📄
 
